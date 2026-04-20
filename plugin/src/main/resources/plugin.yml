@@ -2,9 +2,11 @@ name: Topper
 version: '${project.version}'
 main: me.hsgamer.topper.spigot.plugin.TopperPlugin
 api-version: 1.13
+authors: [HsGamer, Bytezlol]
 softdepend:
   - PlaceholderAPI
   - MiniPlaceholders
   - LuckPerms
   - LastLoginAPI
 folia-supported: true
+description: Topper fork for DaniSMP allowing various extra features
